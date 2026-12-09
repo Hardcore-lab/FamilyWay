@@ -166,11 +166,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #168ad6; outline-offs
 .footer-nav { gap: clamp(9px, 1.55vw, 20px); justify-content: center; }
 .footer-nav a { font-size: 11px; font-weight: 650; }
 .site-footer small { font-size: 10px; border-left: 1px solid #ffffff70; padding-left: 17px; white-space: nowrap; }
-.social { gap: 8px; }
-.social button { width: 24px; height: 24px; overflow: hidden; display: grid; place-items: center; background: #fff; color: #315a91; border-radius: 50%; font-size: 13px; font-weight: 900; }
-.social button:hover { filter: brightness(1.13); }
-.social button:active { filter: brightness(.9); }
-.social button:focus-visible { outline-color: #fff; }
 dialog { width: min(90vw, 500px); margin: auto; border: 0; border-radius: 20px; padding: 30px; background: #f8fbff; color: #0c2747; box-shadow: 0 16px 48px #132f5f50; }
 dialog::backdrop { background: #10264480; }
 dialog p { margin: 14px 0 20px; }
@@ -225,7 +220,7 @@ dialog p { margin: 14px 0 20px; }
 [data-page='opportunities'] .site-footer { background: linear-gradient(100deg, #3763a4, #3362a6); }
 [data-page='training'] .site-footer { background: linear-gradient(100deg, #385f98, #376191); }
 @media (min-width: 1200px) {
-  .site-footer { display: grid; grid-template-columns: 280px minmax(0, 1fr) 94px 173px; }
+  .site-footer { display: grid; grid-template-columns: 280px minmax(0, 1fr) 173px; }
   .footer-nav { justify-content: flex-start; }
 }
 @media (max-width: 1060px) {

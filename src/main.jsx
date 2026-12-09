@@ -46,12 +46,6 @@ function Footer() {
   return <footer className="site-footer flex items-center justify-between">
     <Logo footer />
     <nav className="footer-nav flex flex-wrap items-center" aria-label="Меню в подвале"><Navigation /></nav>
-    <div className="social flex items-center" role="group" aria-label="Социальные сети">
-      {/* TODO: Добавить ссылки на официальные страницы после согласования адресов. */}
-      <button type="button" aria-label="ВКонтакте"><Art name="social-vk" width={26} height={26} /></button>
-      <button type="button" aria-label="Telegram"><Art name="social-telegram" width={26} height={26} /></button>
-      <button type="button" aria-label="Видео"><Art name="social-video" width={26} height={26} /></button>
-    </div>
     <small>© 2025. Твой маршрут к семье</small>
   </footer>;
 }
