@@ -38,7 +38,7 @@ function Header({ show }) {
   return <header className="site-header flex items-center justify-between">
     <Logo />
     <nav className="header-nav flex flex-wrap items-center" aria-label="Основное меню"><Navigation /></nav>
-    <Button onClick={() => show('Личный кабинет', 'Личный кабинет появится после подключения сервиса авторизации.')}><span aria-hidden="true">♙</span> Личный кабинет</Button>
+    <Button onClick={() => show('Личный кабинет', 'В личном кабинете осуществляется доступ к работе с чат-ботом')}><span aria-hidden="true">♙</span> Личный кабинет</Button>
   </header>;
 }
 
@@ -46,7 +46,7 @@ function Footer() {
   return <footer className="site-footer flex items-center justify-between">
     <Logo footer />
     <nav className="footer-nav flex flex-wrap items-center" aria-label="Меню в подвале"><Navigation /></nav>
-    <small>© 2025. Твой маршрут к семье</small>
+    <small>© 2026. Твой маршрут к семье</small>
   </footer>;
 }
 
@@ -126,7 +126,7 @@ function Home({ show }) {
         <section className="panel panel-green">
           <h2>Нужна помощь?</h2>
           <p>Наши специалисты<br />ответят на ваши вопросы<br />и помогут на каждом этапе</p>
-          <div className="home-phone"><a href="tel:+78005553535"><span aria-hidden="true">☎</span> 8 (800) 555-35-35</a><small>Звонок бесплатный</small></div>
+          <div className="home-phone"><a href="tel:+79255520052"><span aria-hidden="true">☎</span> +7 925 552 00 52</a></div>
           <Art className="panel-art support" name="support" />
           <Button href="/opportunities#contacts" outline>Задать вопрос</Button>
         </section>
@@ -151,7 +151,7 @@ function Opportunities({ show }) {
         <Art name="help-banner" width={332} height={180} />
         <div><h2>Остались вопросы?</h2><p>Наши специалисты всегда готовы помочь<br /> и ответить на ваши вопросы.</p></div>
         <div className="contact-actions flex flex-col items-center">
-          <Button href="tel:+78005553535"><span aria-hidden="true">☎</span> 8 (800) 555-35-35</Button>
+          <Button href="tel:+79255520052"><span aria-hidden="true">☎</span> +7 925 552 00 52</Button>
           <button type="button" onClick={() => show('Задать вопрос онлайн', 'Онлайн-форма появится после подключения службы поддержки.')}>Или задать вопрос онлайн <span aria-hidden="true">→</span></button>
         </div>
       </section>
