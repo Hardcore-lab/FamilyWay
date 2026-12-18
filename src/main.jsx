@@ -187,7 +187,7 @@ function Training({ show }) {
         </section>
         <section className="panel free-panel">
           <div className="free-heading flex items-start"><span aria-hidden="true">✓</span><div><h2>Обучение бесплатное</h2><p>и доступно для всех<br />будущих приемных родителей</p></div></div>
-          <Button arrow onClick={() => show('Перейти к обучению', 'Ссылка на учебную платформу появится после подключения курса.')}>Перейти к обучению</Button>
+          <Button arrow onClick={() => show('Перейти к обучению', <>Запись на ШПР производится по номеру:<br /><a className="underline font-bold" href="tel:+74950000000">+7 495 (000) 00-00</a></>)}>Перейти к обучению</Button>
         </section>
       </div>
       <Ribbon training />
